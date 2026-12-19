@@ -31,9 +31,8 @@ is not ours to ship.
 
 ## Install
 
-- **From the Figma Community:** [Warp Type](https://www.figma.com/community/plugin/1707611803557862644)
-  (in review with Figma; the link works once the listing is approved). Open it in any
-  design file and run it from the Plugins menu.
+- **From the Figma Community:** [Warp Type](https://www.figma.com/community/plugin/1707611803557862644).
+  Open it in any design file and run it from the Plugins menu.
 - **Try it first:** duplicate the [Warp Type playground](https://www.figma.com/design/PEUpXwsySU8WC4Jste9Zz9).
 - **From source:** see [Development](#development).
 
